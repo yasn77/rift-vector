@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Assemble Pages site
         run: mkdir -p _site && cp -r dist/web/. _site/ && rm -f _site/index.html && cp web/game.html _site/game.html && cp web/index.html _site/index.html && cp -r web/img _site/img
